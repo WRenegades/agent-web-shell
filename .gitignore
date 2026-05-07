@@ -1,0 +1,5 @@
+# 忽略 node_modules 文件夹
+node_modules/
+
+# 忽略 logs 文件夹
+logs/
